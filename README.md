@@ -2,6 +2,8 @@
 
 ![Riftline](assets/git-profile/banner.svg)
 
+[![Architecture](assets/git-profile/nav-1.svg)](#architecture-overview) [![Build & usage](assets/git-profile/nav-2.svg)](#build-and-usage) [![Benchmarks](assets/git-profile/nav-3.svg)](#benchmark-snapshot)
+
 </div>
 
 # Riftline
